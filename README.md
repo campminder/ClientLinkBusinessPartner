@@ -92,16 +92,3 @@ the key, for example `Shared Key (cm.sharedKey) was not specified in app config 
 The server needs its own `AppSettings.secrets.config` in the site root, next to
 `Web.Config`, with the production `cm.sharedKey`. The file is not in source control, so
 the deploy must put it there. Without it, every signed request fails with the error above.
-
-## History
-
-This code came from an SVN repository and targeted .NET Framework 4.0. The move to Git:
-
-- removed SVN metadata, build output, and Visual Studio user files;
-- changed `CampMinderClientLink` to reference `BusinessPartnerCore` as a project in this
-  repo, not as a DLL from a separate `CM2` checkout;
-- removed the `BVPConsole` project, which was not in the repo;
-- retargeted all projects to .NET Framework 4.8;
-- moved `cm.sharedKey` out of `Web.Config` into `AppSettings.secrets.config`.
-
-`copyDlls.cmd` copies DLLs from the old `CM2` path. The project reference replaces it.
