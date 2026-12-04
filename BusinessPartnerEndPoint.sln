@@ -1,0 +1,82 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 2013
+VisualStudioVersion = 12.0.31101.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{E24C65DC-7377-472B-9ABA-BC803B73C61A}") = "www", "www\", "{66B41F21-54D4-4A78-B0B9-B8EC6666B15B}"
+	ProjectSection(WebsiteProperties) = preProject
+		TargetFrameworkMoniker = ".NETFramework,Version%3Dv4.8"
+		ProjectReferences = "{77CF85AB-DAE7-42EE-864F-F62B69550F81}|CampMinderClientLink.dll;"
+		Debug.AspNetCompiler.VirtualPath = "/www"
+		Debug.AspNetCompiler.PhysicalPath = "www\"
+		Debug.AspNetCompiler.TargetPath = "PrecompiledWeb\www\"
+		Debug.AspNetCompiler.Updateable = "true"
+		Debug.AspNetCompiler.ForceOverwrite = "true"
+		Debug.AspNetCompiler.FixedNames = "false"
+		Debug.AspNetCompiler.Debug = "True"
+		Release.AspNetCompiler.VirtualPath = "/www"
+		Release.AspNetCompiler.PhysicalPath = "www\"
+		Release.AspNetCompiler.TargetPath = "PrecompiledWeb\www\"
+		Release.AspNetCompiler.Updateable = "true"
+		Release.AspNetCompiler.ForceOverwrite = "true"
+		Release.AspNetCompiler.FixedNames = "false"
+		Release.AspNetCompiler.Debug = "False"
+		VWDPort = "7820"
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BusinessPartnerCore", "BusinessPartnerCore\BusinessPartnerCore.csproj", "{A5DD4323-B920-47A4-85EC-2FE4A8CE2182}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CampMinderClientLink", "CampMinderClientLink\CampMinderClientLink.csproj", "{77CF85AB-DAE7-42EE-864F-F62B69550F81}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|.NET = Debug|.NET
+		Debug|Any CPU = Debug|Any CPU
+		Debug|Mixed Platforms = Debug|Mixed Platforms
+		Debug|x86 = Debug|x86
+		Release|.NET = Release|.NET
+		Release|Any CPU = Release|Any CPU
+		Release|Mixed Platforms = Release|Mixed Platforms
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{66B41F21-54D4-4A78-B0B9-B8EC6666B15B}.Debug|.NET.ActiveCfg = Debug|Any CPU
+		{66B41F21-54D4-4A78-B0B9-B8EC6666B15B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{66B41F21-54D4-4A78-B0B9-B8EC6666B15B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{66B41F21-54D4-4A78-B0B9-B8EC6666B15B}.Debug|Mixed Platforms.ActiveCfg = Debug|Any CPU
+		{66B41F21-54D4-4A78-B0B9-B8EC6666B15B}.Debug|Mixed Platforms.Build.0 = Debug|Any CPU
+		{66B41F21-54D4-4A78-B0B9-B8EC6666B15B}.Release|.NET.ActiveCfg = Debug|Any CPU
+		{66B41F21-54D4-4A78-B0B9-B8EC6666B15B}.Release|Any CPU.ActiveCfg = Debug|Any CPU
+		{66B41F21-54D4-4A78-B0B9-B8EC6666B15B}.Release|Any CPU.Build.0 = Debug|Any CPU
+		{66B41F21-54D4-4A78-B0B9-B8EC6666B15B}.Release|Mixed Platforms.ActiveCfg = Debug|Any CPU
+		{66B41F21-54D4-4A78-B0B9-B8EC6666B15B}.Release|Mixed Platforms.Build.0 = Debug|Any CPU
+		{66B41F21-54D4-4A78-B0B9-B8EC6666B15B}.Release|x86.ActiveCfg = Debug|.NET
+		{A5DD4323-B920-47A4-85EC-2FE4A8CE2182}.Debug|.NET.ActiveCfg = Debug|Any CPU
+		{A5DD4323-B920-47A4-85EC-2FE4A8CE2182}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A5DD4323-B920-47A4-85EC-2FE4A8CE2182}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A5DD4323-B920-47A4-85EC-2FE4A8CE2182}.Debug|Mixed Platforms.ActiveCfg = Debug|Any CPU
+		{A5DD4323-B920-47A4-85EC-2FE4A8CE2182}.Debug|Mixed Platforms.Build.0 = Debug|Any CPU
+		{A5DD4323-B920-47A4-85EC-2FE4A8CE2182}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{A5DD4323-B920-47A4-85EC-2FE4A8CE2182}.Release|.NET.ActiveCfg = Release|Any CPU
+		{A5DD4323-B920-47A4-85EC-2FE4A8CE2182}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A5DD4323-B920-47A4-85EC-2FE4A8CE2182}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A5DD4323-B920-47A4-85EC-2FE4A8CE2182}.Release|Mixed Platforms.ActiveCfg = Release|Any CPU
+		{A5DD4323-B920-47A4-85EC-2FE4A8CE2182}.Release|Mixed Platforms.Build.0 = Release|Any CPU
+		{A5DD4323-B920-47A4-85EC-2FE4A8CE2182}.Release|x86.ActiveCfg = Release|Any CPU
+		{77CF85AB-DAE7-42EE-864F-F62B69550F81}.Debug|.NET.ActiveCfg = Debug|Any CPU
+		{77CF85AB-DAE7-42EE-864F-F62B69550F81}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{77CF85AB-DAE7-42EE-864F-F62B69550F81}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{77CF85AB-DAE7-42EE-864F-F62B69550F81}.Debug|Mixed Platforms.ActiveCfg = Debug|Any CPU
+		{77CF85AB-DAE7-42EE-864F-F62B69550F81}.Debug|Mixed Platforms.Build.0 = Debug|Any CPU
+		{77CF85AB-DAE7-42EE-864F-F62B69550F81}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{77CF85AB-DAE7-42EE-864F-F62B69550F81}.Release|.NET.ActiveCfg = Release|Any CPU
+		{77CF85AB-DAE7-42EE-864F-F62B69550F81}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{77CF85AB-DAE7-42EE-864F-F62B69550F81}.Release|Any CPU.Build.0 = Release|Any CPU
+		{77CF85AB-DAE7-42EE-864F-F62B69550F81}.Release|Mixed Platforms.ActiveCfg = Release|Any CPU
+		{77CF85AB-DAE7-42EE-864F-F62B69550F81}.Release|Mixed Platforms.Build.0 = Release|Any CPU
+		{77CF85AB-DAE7-42EE-864F-F62B69550F81}.Release|x86.ActiveCfg = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

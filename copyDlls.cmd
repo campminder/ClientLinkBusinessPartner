@@ -1,0 +1,1 @@
+copy "..\CM2\BusinessPartnerCore\bin\Debug\*.*" "campMinderClientLink\CampMinderClientLink\bin\Debug" /Y
