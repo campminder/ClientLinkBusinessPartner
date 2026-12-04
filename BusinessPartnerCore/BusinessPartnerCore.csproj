@@ -73,6 +73,7 @@
     <Compile Include="Serialization\XML\ConnectionRequest.cs" />
     <Compile Include="Serialization\XML\ErrorObject.cs" />
     <Compile Include="Serialization\XML\ResponseObject.cs" />
+    <Compile Include="Serialization\XML\SafeXml.cs" />
     <Compile Include="Serialization\XML\StaffData.cs" />
     <Compile Include="Serialization\XML\StaffDataContainer.cs" />
     <Compile Include="TextUtilities.cs" />

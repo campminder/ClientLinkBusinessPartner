@@ -29,9 +29,9 @@ namespace CMinder.BusinessPartnerCore {
         /// </summary>
         /// <param name="xmlDocument">The XML document as string.</param>
         public ResponseObject(string xmlString) {
-            XmlDocument xmlDocument = new XmlDocument();
+            XmlDocument xmlDocument;
             try {
-                xmlDocument.LoadXml(xmlString);
+                xmlDocument = SafeXml.Load(xmlString);
             } catch (Exception ex) {
                 throw new ApplicationException("Parsing of XML failed. Invalid XML document.", ex);
             }
